@@ -1,0 +1,67 @@
+/* Styling untuk keseluruhan halaman */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Container utama galeri */
+.container-galeri {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menata setiap item gambar */
+.item-galeri {
+    /* Mengatur agar item galeri berbaris horizontal (seperti grid) */
+    float: left; 
+    
+    /* Ukuran item galeri */
+    width: 28%; /* Sesuaikan persentase agar 3-4 item muat dalam 1 baris */
+    margin: 10px;
+    padding: 10px;
+    
+    /* Border dan Shadow */
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+/* Efek saat kursor diarahkan ke item galeri */
+.item-galeri:hover {
+    border: 1px solid #777;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Styling untuk gambar di dalam item galeri */
+.item-galeri img {
+    width: 100%;
+    height: auto;
+    display: block; /* Menghilangkan spasi ekstra di bawah gambar */
+}
+
+/* Deskripsi gambar */
+.deskripsi {
+    padding: 15px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Membersihkan float agar layout tidak kacau setelah item-galeri */
+.container-galeri::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Responsif (Opsional: untuk tampilan di layar kecil) */
+@media (max-width: 600px) {
+    .item-galeri {
+        width: 90%; /* Menampilkan 1 gambar per baris di HP */
+        float: none;
+        margin: 10px auto;
+    }
+}
